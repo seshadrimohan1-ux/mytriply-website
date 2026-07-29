@@ -9,7 +9,8 @@ const app = express();
 app.use(bodyParser.json());
 
 const client = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY
+  apiKey: process.env."OPENAI_API_KEY"
+  // to change later
 });
 
 // Example endpoint — you will add more later
